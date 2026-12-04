@@ -45,4 +45,6 @@
 
 ## 후속 실험 집계
 
+[다른 PC에서 다시 채점하는 방법](../reproduction-guide.md)에서 recall_v2의 확정 주석·표본 예측과 익수·부표의 세부 결과 파일을 확인할 수 있다.
+
 [연구 개요](../../README.md)와 [후속 실험 집계 JSON](research-evidence.json)을 연결했다. 집계에는 모델별 적중·오탐, 검수 범위, 주석과 분할 점검, 사례 실험의 표본 범위가 담겨 있다. recall_v2의 Pexels 비교본과 출처는 [영상 3편 검증 문서](../research/recall-v2-video-evaluation.md)에 있다.

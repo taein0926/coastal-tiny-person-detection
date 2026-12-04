@@ -12,4 +12,4 @@ SSPNet으로 사람을 찾고 Tracker로 위치를 연결했다. 초당 5개 표
 
 별도 파도풀 영상에서 로프 안쪽을 따라간 사람의 원본 8.60\~9.00초 표본 3개를 비교했다. 거리만 쓰면 세 표본 모두 접근 주의가 나왔고, 방향까지 쓰면 세 표본 모두 주의가 표시되지 않았다. 9.20초부터 탐지가 끊겨 집계는 같은 ID가 이어진 세 표본에 한정됐다.
 
-[후속 실험 집계](../results/research-evidence.json) · [탐지·추적 방식](drowning-detection.md)
+[주의·경보 시각 기록](../results/lifeguard/boundary-events.json) · [후속 실험 집계](../results/research-evidence.json) · [탐지·추적 방식](drowning-detection.md)

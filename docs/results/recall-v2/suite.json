@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "selected_on": "2026-11-13",
+  "split": "test",
+  "videos": [
+    {
+      "id": "37293834",
+      "file": "data/videos/pexels_37293834.mp4",
+      "sha256": "6796fb7e68aa0fc56cd6c1d98e58b72063311945e29ca7a2718a6e7ac679461c",
+      "frames": 904,
+      "fps": 29.97002997002997,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 30.163466666666668,
+      "purpose": "밝고 잔잔한 중거리 수영자",
+      "annotation_status": "39_sample_set_reviewed_with_exclusions"
+    },
+    {
+      "id": "5012847",
+      "file": "data/videos/pexels_5012847_people_swimming_at_the_beach.mp4",
+      "sha256": "c01e2ebc74004b5cd1aaf5e4437b1980ed978642bcbda6950fc8714e9ed8f269",
+      "frames": 704,
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 28.16,
+      "purpose": "파도 가림과 작은 머리·상체",
+      "annotation_status": "39_sample_set_reviewed_with_exclusions"
+    },
+    {
+      "id": "9700143",
+      "file": "data/videos/pexels_9700143.mp4",
+      "sha256": "b836101da9bb18ecd55eae88b13b59961519db59d58bec5745200ca181fa63f8",
+      "frames": 368,
+      "fps": 23.976023976023978,
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 15.348666666666666,
+      "purpose": "서퍼·역광·반사와 파도 가림",
+      "annotation_status": "39_sample_set_reviewed_with_exclusions"
+    }
+  ],
+  "public_checkpoint": "data/weights/faster_rcnn_sspnet.pth",
+  "public_sha256": "912cc5b6f8a45b0f4521c9bf325868ed10dd4757497fb6ba8843fdbd26b09e4a",
+  "training_run": "analysis_results/recall_training/recall_v2_main",
+  "checkpoint_name": "best_small_swimmer.pth",
+  "protocol": {
+    "mode": "full",
+    "frame_stride": 1,
+    "long_edge": 1280,
+    "short_edge": 1024,
+    "max_detections": 500,
+    "save_min_score": 0.001,
+    "audio": false,
+    "threshold_policy": "원본은 사진 검증 epoch 0, 선택 모델은 best_selection의 임계값을 영상 전체에 고정. 영상으로 재선택하지 않음.",
+    "quantitative_status": "원본·확대 대조를 마친 39개 고정 표본의 재현율. 미확정 영역 제외. 독립 2차 검토 없음."
+  },
+  "ground_truth": {
+    "file": "data/video_evaluation/ground_truth.json",
+    "sha256": "246a55ce9fc4865efc1a9d10a50389d4fe8f41c05a7bdf26f01a1538c0300b9c",
+    "manifest": "data/video_evaluation/annotation_manifest.json",
+    "sample_frames": 39
+  }
+}

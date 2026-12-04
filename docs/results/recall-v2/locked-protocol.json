@@ -1,0 +1,37 @@
+{
+  "suite_sha256": "a1778ba2564b5d74f05e9d6ca0407f3f04e64f21f8274ec603e18a5b3996aa2b",
+  "selection": {
+    "epoch": 1,
+    "point": {
+      "threshold": 0.2,
+      "small_swimmer_positives": 24,
+      "small_swimmer_hits": 20,
+      "small_swimmer_recall": 0.8333333333333334,
+      "person_recall": 0.7597402597402597,
+      "TP": 117,
+      "FP": 163,
+      "FN": 37,
+      "FP_per_image": 3.0185185185185186
+    },
+    "definition": {
+      "space": "원본 이미지",
+      "low_inclusive": 2.0,
+      "high_exclusive": 20.0,
+      "measure": "sqrt(width*height)"
+    },
+    "fp_budget": 4.0,
+    "match_iou": 0.3,
+    "quality_manifest_sha256": "e5ba759ee3e49eed1ff8b7dbcd6765c9a6cc05389a298dfd21822b0a1ff98c71",
+    "stale_epochs": 2
+  },
+  "thresholds": {
+    "public": 0.15,
+    "finetuned": 0.2
+  },
+  "checkpoint_sha256": {
+    "public": "912cc5b6f8a45b0f4521c9bf325868ed10dd4757497fb6ba8843fdbd26b09e4a",
+    "finetuned": "6c9ff6e2ed5c99de502ad580b25a273fa3fd461b65cdb08559b9e58ad256862c"
+  },
+  "quantitative_status": "원본·확대 대조를 마친 39개 고정 표본의 재현율. 미확정 영역 제외. 독립 2차 검토 없음.",
+  "ground_truth_sha256": "246a55ce9fc4865efc1a9d10a50389d4fe8f41c05a7bdf26f01a1538c0300b9c"
+}

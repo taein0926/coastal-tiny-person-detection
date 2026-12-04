@@ -31,17 +31,23 @@
 
 https://github.com/user-attachments/assets/42b5f241-39db-428d-a258-df79e9978f9a
 
+[저장소의 MP4](../assets/recall-v2-37293834.mp4)
+
 ### 파도에 가려지는 작은 수영자
 
 22.0초에서 작은 수영자 2개 중 공개 모델은 1개, recall_v2는 2개를 찾았다.
 
 https://github.com/user-attachments/assets/9ae2c7cd-0fd9-4cfc-ae7e-0e10a064fc3d
 
+[저장소의 MP4](../assets/recall-v2-5012847.mp4)
+
 ### 역광과 파도가 있는 해변
 
 0.0초에서 두 모델 모두 3개를 찾았다. 오탐은 공개 모델 9개, recall_v2 5개였다.
 
 https://github.com/user-attachments/assets/1392d69f-51e7-44e1-8c4a-6807dc8f6afb
+
+[저장소의 MP4](../assets/recall-v2-9700143.mp4)
 
 ## 공통 검출 점수로 재채점
 
@@ -55,4 +61,4 @@ https://github.com/user-attachments/assets/1392d69f-51e7-44e1-8c4a-6807dc8f6afb
 
 공통 점수에서는 recall_v2의 적중과 오탐이 함께 늘었다. 첫 표의 오탐 감소는 미리 선택한 가중치와 점수 조합에서 관찰한 결과다.
 
-[후속 실험 집계](../results/research-evidence.json) · [Pexels 37293834](https://www.pexels.com/video/scenic-mediterranean-coastline-with-swimmers-37293834/) · [Pexels 5012847](https://www.pexels.com/video/people-swimming-at-the-beach-5012847/) · [Pexels 9700143](https://www.pexels.com/ko-kr/video/surfers-on-the-sea-9700143/) · [Pexels 이용 조건](https://www.pexels.com/license/)
+[CPU에서 다시 채점하기](../reproduction-guide.md#recall_v2-결과-다시-계산) · [후속 실험 집계](../results/research-evidence.json) · [Pexels 37293834](https://www.pexels.com/video/scenic-mediterranean-coastline-with-swimmers-37293834/) · [Pexels 5012847](https://www.pexels.com/video/people-swimming-at-the-beach-5012847/) · [Pexels 9700143](https://www.pexels.com/ko-kr/video/surfers-on-the-sea-9700143/) · [Pexels 이용 조건](https://www.pexels.com/license/)

@@ -35,6 +35,8 @@ AnnotationPiriapolis v4의 배포본 test 33장에서 물속과 모래사장 사
 
 [결과표와 출처](docs/results/README.md) · [후속 실험 집계](docs/results/research-evidence.json) · [실험별 실행 환경과 경로](docs/experiment-guide.md) · [Colab 사용 안내](docs/colab-guide.md) · [외부 자료 출처](THIRD_PARTY_NOTICES.md)
 
+[다른 PC에서 연구 이어가기](docs/reproduction-guide.md)
+
 ## 추가 실험
 
 - 공개 모델은 8픽셀 미만과 8\~12픽셀 수영자가 포함된 독립 평가셋에서 오탐 수준을 맞춰 크기별 재현율을 비교한다.

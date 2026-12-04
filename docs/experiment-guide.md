@@ -2,6 +2,8 @@
 
 [루트의 연구 개요](../README.md)에서 전체 실험을 확인할 수 있다. 이 문서는 [공개 모델 비교](research/public-model-comparison.md)와 [해변 이미지 테스트](research/beach-image-evaluation.md)에 사용한 코드와 실행 환경을 설명한다.
 
+다른 PC의 첫 실행은 [연구 재현 안내](reproduction-guide.md)에서 시작한다.
+
 ## 데이터와 평가 범위
 
 - **5에포크 추가 학습**은 YoloBeachTrain v2의 train·valid·test 전체 2,961장으로 진행했다. 증강본을 포함한다.

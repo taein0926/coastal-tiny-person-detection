@@ -9,4 +9,6 @@
 - **비교 영상 원본**: [Pexels 19953301](https://www.pexels.com/video/19953301/), [Pexels 37277130](https://www.pexels.com/video/37277130/). 원본 프레임에 각 모델의 예측 박스를 표시하고 두 화면을 병치했다.
 - **recall_v2 비교 영상 원본**: [Pexels 37293834](https://www.pexels.com/video/scenic-mediterranean-coastline-with-swimmers-37293834/), [Pexels 5012847](https://www.pexels.com/video/people-swimming-at-the-beach-5012847/), [Pexels 9700143](https://www.pexels.com/ko-kr/video/surfers-on-the-sea-9700143/). 탐지 결과를 원본 프레임에 겹쳐 표현한 비교본이다. [Pexels 이용 조건](https://www.pexels.com/license/)
 
+- **recall_v2 학습 사진 자료**는 [SeaDronesSee OD v2](https://seadronessee.cs.uni-tuebingen.de/dataset)와 [MOBDrone](https://zenodo.org/records/5996890)을 사용했다. MOBDrone 제공자는 Creative Commons Attribution 조건과 논문 인용을 안내한다. [제공자 이용 안내](https://aimh.isti.cnr.it/dataset/mobdrone/)
+
 공개 저장소라는 사실이 외부 코드·가중치·데이터·영상에 새로운 이용 권한을 부여하지는 않는다. 각 자료의 출처 고지와 이용 조건은 별도로 유지된다.

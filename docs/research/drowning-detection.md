@@ -25,4 +25,4 @@ SSPNet으로 사람 위치를 찾고 Tracker로 같은 사람을 연결했다. �
 - 후속 설정은 공개 SSPNet의 입력 해상도, 상태 판별 가중치, 재연결 설정, 판정 기준을 함께 바꿨다. 같은 영상에서 익수 적중은 21개에서 15개로, 정상 오탐은 2,188개에서 332개로 줄었다. 후속 상태 가중치의 학습 자료에는 이 영상의 일부가 포함됐다.
 - 동일 탐지 결과에서 한 사람이 다시 나타난 5회 중 기존 Tracker는 1회, 최대 2초 재연결 Tracker는 3회 같은 ID를 유지했다. 다른 사람의 ID를 붙인 사례도 있었다. 재연결이 사건 단위 익수 경보에 미친 영향은 별도 평가 항목이다.
 
-[후속 실험 집계](../results/research-evidence.json) · [같은 탐지·추적을 사용한 부표 경계 사례](buoy-boundary-alerts.md)
+[상태 점수별 집계 CSV](../results/lifeguard/drowning-holdout-thresholds.csv) · [시간 이력 비교 CSV](../results/lifeguard/drowning-visible-history.csv) · [후속 실험 집계](../results/research-evidence.json) · [같은 탐지·추적을 사용한 부표 경계 사례](buoy-boundary-alerts.md)

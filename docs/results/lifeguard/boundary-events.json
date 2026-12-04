@@ -1,0 +1,407 @@
+{
+  "detector": "SSPNet",
+  "detection_threshold": 0.25,
+  "tracker": "ReconnectingTracker",
+  "sample_hz": 5,
+  "source_time": [
+    34.48445,
+    59.893166666666666
+  ],
+  "observed_frames": 128,
+  "tracked_boxes": 9919,
+  "boundary_unavailable_seconds": [],
+  "reviewed_nonperson_exclusions": [
+    {
+      "frame": 111,
+      "seconds": 47.097049999999996,
+      "reason": "부표",
+      "track_id": 319,
+      "bbox": [
+        1900.6524658203125,
+        494.85052490234375,
+        1918.154052734375,
+        520.5684204101562
+      ],
+      "detection_score": 0.37309354543685913
+    },
+    {
+      "frame": 116,
+      "seconds": 48.09805,
+      "reason": "부표",
+      "track_id": 336,
+      "bbox": [
+        1891.8314208984375,
+        484.5726013183594,
+        1910.614013671875,
+        509.4293518066406
+      ],
+      "detection_score": 0.34656593203544617
+    },
+    {
+      "frame": 117,
+      "seconds": 48.298249999999996,
+      "reason": "부표",
+      "track_id": 336,
+      "bbox": [
+        1886.1961669921875,
+        482.88128662109375,
+        1910.353271484375,
+        514.3212890625
+      ],
+      "detection_score": 0.3085620403289795
+    },
+    {
+      "frame": 123,
+      "seconds": 49.499449999999996,
+      "reason": "부표",
+      "track_id": 336,
+      "bbox": [
+        1887.5692138671875,
+        483.14776611328125,
+        1906.5308837890625,
+        511.37109375
+      ],
+      "detection_score": 0.4366273581981659
+    },
+    {
+      "frame": 126,
+      "seconds": 50.08336666666667,
+      "reason": "부표",
+      "track_id": 336,
+      "bbox": [
+        1891.7864990234375,
+        485.1376647949219,
+        1911.114013671875,
+        510.183837890625
+      ],
+      "detection_score": 0.43964171409606934
+    },
+    {
+      "frame": 129,
+      "seconds": 50.68396666666666,
+      "reason": "부표",
+      "track_id": 336,
+      "bbox": [
+        1890.36376953125,
+        481.13629150390625,
+        1909.7059326171875,
+        510.0352783203125
+      ],
+      "detection_score": 0.30026111006736755
+    },
+    {
+      "frame": 132,
+      "seconds": 51.28456666666666,
+      "reason": "부표",
+      "track_id": 336,
+      "bbox": [
+        1883.70849609375,
+        482.3604431152344,
+        1905.5423583984375,
+        512.1640625
+      ],
+      "detection_score": 0.5726091861724854
+    },
+    {
+      "frame": 133,
+      "seconds": 51.484766666666665,
+      "reason": "부표",
+      "track_id": 336,
+      "bbox": [
+        1886.6162109375,
+        481.6738586425781,
+        1906.034912109375,
+        505.989990234375
+      ],
+      "detection_score": 0.4525243937969208
+    },
+    {
+      "frame": 175,
+      "seconds": 59.893166666666666,
+      "reason": "부표",
+      "track_id": 570,
+      "bbox": [
+        1876.1968994140625,
+        478.19183349609375,
+        1901.9202880859375,
+        510.6653137207031
+      ],
+      "detection_score": 0.4907582998275757
+    }
+  ],
+  "rule": {
+    "max_missing_samples": 2,
+    "near_distance_px": 120,
+    "min_approach_px_per_s": 20,
+    "outside_distance_px": 0,
+    "outside_samples": 1
+  },
+  "visually_verified_crossing_interval_s": [
+    45.7124,
+    46.2129
+  ],
+  "crossing_tracker_id": 250,
+  "crossing_track_observations": [
+    {
+      "seconds": 43.69365,
+      "track_id": 250,
+      "distance_px": 16.608767017943396,
+      "caution": false,
+      "alarm": false
+    },
+    {
+      "seconds": 43.89385,
+      "track_id": 250,
+      "distance_px": null,
+      "caution": false,
+      "alarm": false
+    },
+    {
+      "seconds": 44.094049999999996,
+      "track_id": 250,
+      "distance_px": -5.918938441325019,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 44.29425,
+      "track_id": 250,
+      "distance_px": -16.10848018139684,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 44.49445,
+      "track_id": 250,
+      "distance_px": -10.001005486253193,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 44.694649999999996,
+      "track_id": 250,
+      "distance_px": -16.571606308399403,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 44.89485,
+      "track_id": 250,
+      "distance_px": -16.531615867723175,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 45.09505,
+      "track_id": 250,
+      "distance_px": -23.098320228591167,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 45.295249999999996,
+      "track_id": 250,
+      "distance_px": -11.79687555840467,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 45.49545,
+      "track_id": 250,
+      "distance_px": 3.878549929568604,
+      "caution": false,
+      "alarm": false
+    },
+    {
+      "seconds": 45.69565,
+      "track_id": 250,
+      "distance_px": 3.1474931343193777,
+      "caution": false,
+      "alarm": false
+    },
+    {
+      "seconds": 45.895849999999996,
+      "track_id": 250,
+      "distance_px": -9.762452639931844,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 46.09605,
+      "track_id": 250,
+      "distance_px": -14.718415098254402,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 46.29625,
+      "track_id": 250,
+      "distance_px": -69.79668307000794,
+      "caution": false,
+      "alarm": true
+    },
+    {
+      "seconds": 46.496449999999996,
+      "track_id": 250,
+      "distance_px": null,
+      "caution": false,
+      "alarm": false
+    },
+    {
+      "seconds": 46.69665,
+      "track_id": 250,
+      "distance_px": null,
+      "caution": false,
+      "alarm": false
+    },
+    {
+      "seconds": 46.89685,
+      "track_id": 250,
+      "distance_px": null,
+      "caution": false,
+      "alarm": false
+    },
+    {
+      "seconds": 47.097049999999996,
+      "track_id": 250,
+      "distance_px": -72.00899939719021,
+      "caution": false,
+      "alarm": true
+    }
+  ],
+  "caution_before_verified_crossing": [],
+  "caution_lead_interval_s": null,
+  "caution_during_crossing_window": [],
+  "first_outside_alarm": {
+    "track_id": 250,
+    "frame": 96,
+    "start": 44.094049999999996,
+    "samples": 7,
+    "last": 45.295249999999996
+  },
+  "alarm_near_video_crossing": {
+    "track_id": 250,
+    "frame": 105,
+    "start": 45.895849999999996,
+    "samples": 3,
+    "last": 46.29625
+  },
+  "alarm_offset_from_crossing_s": [
+    -0.31705000000000183,
+    0.18344999999999345
+  ],
+  "all_cautions": [
+    {
+      "track_id": 1,
+      "frame": 50,
+      "start": 34.88485,
+      "samples": 3,
+      "estimated_seconds": 2.2145594752771998,
+      "distance_px": 116.73203197904652,
+      "outward_px_s": 44.05530252983171,
+      "relative_px_s": 52.71117496830154,
+      "last": 35.28525
+    },
+    {
+      "track_id": 1,
+      "frame": 55,
+      "start": 35.88585,
+      "samples": 2,
+      "estimated_seconds": 0.5565102658105309,
+      "distance_px": 60.48446626020355,
+      "outward_px_s": 112.60182489226982,
+      "relative_px_s": 108.68526597997395,
+      "last": 36.08605
+    },
+    {
+      "track_id": 137,
+      "frame": 66,
+      "start": 38.08805,
+      "samples": 1,
+      "estimated_seconds": 1.3585154615159492,
+      "distance_px": 90.28772471589468,
+      "outward_px_s": 64.83562965110569,
+      "relative_px_s": 66.46057941449104,
+      "last": 38.08805
+    }
+  ],
+  "all_alarms": [
+    {
+      "track_id": 1,
+      "frame": 57,
+      "start": 36.28625,
+      "samples": 1,
+      "last": 36.28625
+    },
+    {
+      "track_id": 139,
+      "frame": 62,
+      "start": 37.28725,
+      "samples": 1,
+      "last": 37.28725
+    },
+    {
+      "track_id": 233,
+      "frame": 89,
+      "start": 42.69265,
+      "samples": 1,
+      "last": 42.69265
+    },
+    {
+      "track_id": 236,
+      "frame": 91,
+      "start": 43.09305,
+      "samples": 1,
+      "last": 43.09305
+    },
+    {
+      "track_id": 250,
+      "frame": 96,
+      "start": 44.094049999999996,
+      "samples": 7,
+      "last": 45.295249999999996
+    },
+    {
+      "track_id": 250,
+      "frame": 105,
+      "start": 45.895849999999996,
+      "samples": 3,
+      "last": 46.29625
+    },
+    {
+      "track_id": 299,
+      "frame": 106,
+      "start": 46.09605,
+      "samples": 1,
+      "last": 46.09605
+    },
+    {
+      "track_id": 250,
+      "frame": 111,
+      "start": 47.097049999999996,
+      "samples": 1,
+      "last": 47.097049999999996
+    },
+    {
+      "track_id": 250,
+      "frame": 113,
+      "start": 47.49745,
+      "samples": 1,
+      "last": 47.49745
+    },
+    {
+      "track_id": 250,
+      "frame": 115,
+      "start": 47.89785,
+      "samples": 3,
+      "last": 48.298249999999996
+    },
+    {
+      "track_id": 250,
+      "frame": 121,
+      "start": 49.09905,
+      "samples": 3,
+      "last": 49.499449999999996
+    }
+  ]
+}
