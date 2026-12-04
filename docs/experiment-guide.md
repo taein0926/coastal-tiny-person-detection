@@ -4,11 +4,9 @@
 
 ## 데이터와 평가 범위
 
-| 용도 | 데이터 | 범위 |
-|---|---|---|
-| 5 epoch 추가 학습 | YoloBeachTrain v2 | train·valid·test 전체 2,961장, 증강본 포함 |
-| 해변 외부 평가 | AnnotationPiriapolis v4 | 전체 635장, 전체 사람 8,099개 / 물속 사람 2,904개 |
-| 해상 외부 평가·공개 모델 비교 | SeaDronesSee OD v2 validation | 전체 1,547장, swimmer 6,206개 |
+- **5에포크 추가 학습**은 YoloBeachTrain v2의 train·valid·test 전체 2,961장으로 진행했다. 증강본을 포함한다.
+- **해변 외부 평가**는 AnnotationPiriapolis v4 전체 635장을 사용했다. 전체 사람 8,099개와 물속 사람 2,904개를 대상으로 각각 채점했다.
+- **해상 외부 평가와 공개 모델 비교**는 SeaDronesSee OD v2 validation 전체 1,547장과 `swimmer` 정답 6,206개를 사용했다.
 
 AnnotationPiriapolis의 배포본 train·valid·test는 평가 범위를 나타내며 이 데이터로 SSPNet을 학습했다는 뜻이 아니다. YoloBeachTrain과 AnnotationPiriapolis의 사전 중복 점검은 `analysis_results/dataset_independence_20261111/`에 보존돼 있다.
 
@@ -23,10 +21,22 @@ git clone https://github.com/MingboHong/SSPNet.git .sspnet_source
 git -C .sspnet_source checkout f2d0f42273945577a5c6497fd2b384cb545f8f66
 ```
 
-| 가중치 | SHA-256 |
-|---|---|
-| 공개 SSPNet | `912cc5b6f8a45b0f4521c9bf325868ed10dd4757497fb6ba8843fdbd26b09e4a` |
-| 추가 학습 epoch 5 | `690f943c0a01fe40954b823942a65f64df94bb2157766156fa731d5a89f249a1` |
+<details>
+<summary>SSPNet 가중치 SHA-256</summary>
+
+공개 SSPNet
+
+```text
+912cc5b6f8a45b0f4521c9bf325868ed10dd4757497fb6ba8843fdbd26b09e4a
+```
+
+추가 학습 5에포크
+
+```text
+690f943c0a01fe40954b823942a65f64df94bb2157766156fa731d5a89f249a1
+```
+
+</details>
 
 공통 추론 설정은 리사이즈 `(1280, 1024)`, 종횡비 유지, 최대 탐지 수 500이다. 분할 추론은 원본 이미지에서 320×320 타일·20% 겹침으로 검사하고 NMS IoU 0.5로 병합한다. 보고 신뢰도 0.25와 정답 매칭 IoU 0.3은 별도로 적용한다.
 
@@ -45,12 +55,33 @@ README의 학습 결과에 대응하는 보존 코드는 [train_legacy.py](../ss
 
 ### 평가 진입점
 
-| 평가 | 코드·설정 | 기존 결과 경로 |
-|---|---|---|
-| AnnotationPiriapolis 공개 전체·분할 | [Colab 평가 노트북](../notebooks/SSPNet_무료_Colab_추론과_수영자평가.ipynb), [평가 함수](../sspnet_colab/metrics.py) | `analysis_results/tiles_comparison_20261111/` |
-| AnnotationPiriapolis 추가 학습 전체·분할 | [공개 평가 실행기](../scripts/evaluate_piriapolis.py), [Compose](../local_gpu/compose.yaml) | `analysis_results/local_gpu_smoke/evaluation_full_all/`, `evaluation_tiles_all/` |
-| SeaDronesSee 전체 이미지 공개·추가 학습 | [전체 이미지 실행기](../scripts/run_seadronessee_full_images.py), [평가 구현](../scripts/evaluate_seadronessee.py) | `analysis_results/seadronessee_validation/public/full/`, `finetuned/full/` |
-| SSPNet 신뢰도 0.05 | [저장 예측 재채점](../scripts/rescore_sspnet_005.py) | `analysis_results/seadronessee_validation/public/full/metrics_score_005.json` |
+| 평가 | 코드·설정 |
+|---|---|
+| 해변 공개 모델 | [Colab 노트북](../notebooks/SSPNet_무료_Colab_추론과_수영자평가.ipynb) · [평가 함수](../sspnet_colab/metrics.py) |
+| 해변 추가 학습 모델 | [평가 실행기](../scripts/evaluate_piriapolis.py) · [Compose](../local_gpu/compose.yaml) |
+| SeaDronesSee 전체 이미지 | [전체 이미지 실행기](../scripts/run_seadronessee_full_images.py) · [평가 구현](../scripts/evaluate_seadronessee.py) |
+| SSPNet 신뢰도 0.05 | [저장 예측 재채점](../scripts/rescore_sspnet_005.py) |
+
+<details>
+<summary>기존 로컬 결과 경로</summary>
+
+```text
+해변 공개 모델 전체·분할
+analysis_results/tiles_comparison_20261111/
+
+해변 추가 학습 모델 전체·분할
+analysis_results/local_gpu_smoke/evaluation_full_all/
+analysis_results/local_gpu_smoke/evaluation_tiles_all/
+
+SeaDronesSee 전체 이미지 공개·추가 학습
+analysis_results/seadronessee_validation/public/full/
+analysis_results/seadronessee_validation/finetuned/full/
+
+SSPNet 신뢰도 0.05
+analysis_results/seadronessee_validation/public/full/metrics_score_005.json
+```
+
+</details>
 
 SeaDronesSee의 [전체 이미지 실행기](../scripts/run_seadronessee_full_images.py)는 `pilot_full_approval.json`의 기존 소량 점검 기록을 확인한다. 일반 평가 스크립트는 기본 소량 점검이며 전체·분할 네 조합을 처리하므로, README의 전체 이미지 두 조합과 범위를 구분해야 한다. Compose의 명령과 로컬 마운트 경로도 목적에 맞게 확인한다.
 
@@ -63,13 +94,28 @@ AnnotationPiriapolis의 Compose는 `data/AnnotationPiriapolis.v4i.coco.zip`을 �
 | 항목 | 설정 |
 |---|---|
 | 가중치 | 공개 `yolo26m.pt`, 추가 학습 없음 |
-| PT SHA-256 | `401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7` |
-| ONNX SHA-256 | `b3bcb442be867d5652e38bc8a19692d02aaf88531c261f1de1975140100afc3a` |
 | 입력 | `imgsz=1280`, 전체 이미지 |
 | 클래스 | COCO person, `classes=[0]` |
 | 최대 탐지 | 500 |
 | 신뢰도 | 환경 변수 `YOLO_SCORE=0.25` 또는 `0.05` |
 | 장치 | ONNX Runtime `DmlExecutionProvider`, 기록된 어댑터 번호 1 |
+
+<details>
+<summary>YOLO26m 모델 파일 SHA-256</summary>
+
+PT
+
+```text
+401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7
+```
+
+ONNX
+
+```text
+b3bcb442be867d5652e38bc8a19692d02aaf88531c261f1de1975140100afc3a
+```
+
+</details>
 
 [평가 실행기](../scripts/evaluate_yolo26_seadronessee.py)는 `.pt`·`.onnx`, 원본 주석, 이미지 목록의 해시를 확인하며 중간 캐시를 재사용한다. 어댑터 번호는 컴퓨터마다 다르므로 경로와 함께 조정해야 한다.
 
