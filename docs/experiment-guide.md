@@ -1,6 +1,6 @@
 # 실험별 실행 환경과 경로
 
-루트 README는 「YOLO26m과 SSPNet 공개 모델 비교」와 「SSPNet 모델의 해변 미세 객체 탐지 테스트」의 완료된 실험을 정리한다. 이 문서는 해당 결과와 코드의 대응 관계를 설명한다.
+[루트의 연구 개요](../README.md)에서 전체 실험을 확인할 수 있다. 이 문서는 [공개 모델 비교](research/public-model-comparison.md)와 [해변 이미지 테스트](research/beach-image-evaluation.md)에 사용한 코드와 실행 환경을 설명한다.
 
 ## 데이터와 평가 범위
 

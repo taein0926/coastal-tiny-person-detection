@@ -19,6 +19,14 @@ SeaDronesSee OD v2의 검증 이미지 1,547장과 `swimmer` 정답 박스 6,206
 
 ## 비교 영상과 결과 근거
 
-[해변 비교 영상](../assets/public-models-19953301.mp4)에서 왼쪽은 YOLO26m, 오른쪽은 SSPNet이며 두 모델의 검출 기준은 0.25다. 0:00에서 화면 아래쪽의 가까운 수영자와 중앙의 먼 물가를 차례로 보면 박스가 표시되는 차이를 볼 수 있다. 정량 결과는 위 SeaDronesSee 검증셋에서 계산했다. [Pexels 원본 영상](https://www.pexels.com/video/19953301/)
+왼쪽은 YOLO26m, 오른쪽은 SSPNet이며 두 모델의 검출 기준은 0.25다. 첫 영상의 0:00에서 화면 아래쪽의 가까운 수영자와 중앙의 먼 물가를 차례로 보면 박스가 표시되는 차이를 볼 수 있다. 정량 결과는 위 SeaDronesSee 검증셋에서 계산했다.
+
+https://github.com/user-attachments/assets/9afb7fad-d178-4aba-97e4-b564d44fe145
+
+[비교 영상 파일 1](../assets/public-models-19953301.mp4) · [Pexels 원본 19953301](https://www.pexels.com/video/19953301/)
+
+https://github.com/user-attachments/assets/ca291822-0cd8-4e30-9b0f-1c5e03329ceb
+
+[비교 영상 파일 2](../assets/public-models-37277130.mp4) · [Pexels 원본 37277130](https://www.pexels.com/video/37277130/)
 
 [두 모델의 저장 집계](../results/README.md#seadronessee-od-v2-validation) · [공개 SSPNet 신뢰도별 집계](../results/sspnet-thresholds.json) · [검수 범위](../results/research-evidence.json)
