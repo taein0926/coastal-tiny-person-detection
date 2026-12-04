@@ -7,5 +7,6 @@
 - **SeaDronesSee**: [공식 저장소](https://github.com/Ben93kie/SeaDronesSee). README의 예시 이미지는 해당 데이터의 swimmer 주석과 모델 예측을 겹쳐 시각화했다.
 - **YoloBeachTrain v2 / AnnotationPiriapolis v4**: 데이터 출처 및 배포 조건은 원본 배포 페이지와 [연구팀의 데이터 소개](https://research.wur.nl/en/datasets/object-detection-models-training-datasets-and-scripts-for-watchin/)를 따른다. README의 해변 예시는 AnnotationPiriapolis 이미지에서 파생됐다.
 - **비교 영상 원본**: [Pexels 19953301](https://www.pexels.com/video/19953301/), [Pexels 37277130](https://www.pexels.com/video/37277130/). 원본 프레임에 각 모델의 예측 박스를 표시하고 두 화면을 병치했다.
+- **recall_v2 비교 영상 원본**: [Pexels 37293834](https://www.pexels.com/video/scenic-mediterranean-coastline-with-swimmers-37293834/), [Pexels 5012847](https://www.pexels.com/video/people-swimming-at-the-beach-5012847/), [Pexels 9700143](https://www.pexels.com/ko-kr/video/surfers-on-the-sea-9700143/). 탐지 결과를 원본 프레임에 겹쳐 표현한 비교본이다. [Pexels 이용 조건](https://www.pexels.com/license/)
 
 공개 저장소라는 사실이 외부 코드·가중치·데이터·영상에 새로운 이용 권한을 부여하지는 않는다. 각 자료의 출처 고지와 이용 조건은 별도로 유지된다.

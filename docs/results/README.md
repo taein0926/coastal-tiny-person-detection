@@ -43,3 +43,7 @@
 - [video-attachments.json](../assets/video-attachments.json): README 플레이어에 사용하는 GitHub 첨부 주소, 압축 설정, 파일 크기와 SHA-256. 첨부 주소를 단독 줄에 배치하며, 저장소의 MP4 링크도 함께 제공한다.
 
 예시 영상은 왼쪽 YOLO26m, 오른쪽 SSPNet이며 모두 신뢰도 0.25다. 표의 정량 평가 집합과 영상 예시는 별개다. 이미지·영상의 저작권과 이용 조건은 원본 데이터·영상 출처에 따른다.
+
+## 후속 실험 집계
+
+[연구 기록](../research/README.md)과 [후속 실험 집계 JSON](research-evidence.json)을 연결했다. 집계에는 모델별 적중·오탐, 검수 범위, 주석과 분할 점검, 사례 실험의 표본 범위가 담겨 있다. recall_v2의 Pexels 비교본과 출처는 [영상 3편 검증 문서](../research/recall-v2-video-evaluation.md)에 있다.

@@ -1,0 +1,1123 @@
+{
+  "scope": "기존 실험의 공개용 집계. 공통 검출 점수의 영상 결과는 저장 예측을 다시 채점했다.",
+  "public_model_comparison": {
+    "images": 1547,
+    "swimmer_annotations": 6206,
+    "images_without_swimmer_annotations": 261,
+    "visually_reviewed_images": 13,
+    "visual_review": {
+      "artifact": "visual_review.json",
+      "sha256": "cca03feba1b1a875af40d8f7c7f22e286c8f03af9e6850c32de4737c0c8f8189"
+    },
+    "metric_files": [
+      "sea-public-025.json",
+      "sea-public-005.json",
+      "sea-yolo26m-025.json",
+      "sea-yolo26m-005.json"
+    ]
+  },
+  "beach_image_evaluation": {
+    "test": {
+      "images": 33,
+      "annotations": 530,
+      "iou": 0.3,
+      "score_threshold": 0.25,
+      "rows": [
+        {
+          "model": "public",
+          "inference": "full",
+          "tp": 158,
+          "fp_per_image": 2.79
+        },
+        {
+          "model": "public",
+          "inference": "tiles",
+          "tp": 155,
+          "fp_per_image": 3.15
+        },
+        {
+          "model": "finetuned_epoch_5",
+          "inference": "full",
+          "tp": 197,
+          "fp_per_image": 3.33
+        },
+        {
+          "model": "finetuned_epoch_5",
+          "inference": "tiles",
+          "tp": 233,
+          "fp_per_image": 6.48
+        }
+      ]
+    },
+    "split_audit": {
+      "cross_dataset_byte_pixel_and_source_key_matches": [
+        0,
+        0,
+        0
+      ],
+      "training_capture_groups": 210,
+      "training_groups_in_multiple_splits": 186,
+      "piriapolis_source_keys_in_multiple_splits": 3,
+      "piriapolis_shared_keys_involving_test": 2,
+      "source": {
+        "artifact": "audit_results.json",
+        "sha256": "9659e00b447ce58b4393f6866da7ecae83bfd8567c8ba73b610a74252673f87e"
+      }
+    },
+    "public_full_false_positive_audit": {
+      "total_count": 14163,
+      "categories": {
+        "localization": 346,
+        "background_candidate": 13658,
+        "duplicate": 159
+      },
+      "test_categories": {
+        "background_candidate": 36,
+        "localization": 39,
+        "duplicate": 17
+      },
+      "visually_reviewed_background_candidates": 231,
+      "source": {
+        "artifact": "summary.json",
+        "sha256": "efeca70508eb05c4c3cb2ab27b0c669bc680b504cadf4e7b14b963a1bccf75a3"
+      }
+    }
+  },
+  "recall_v2_video_evaluation": {
+    "inferred_frames": 1976,
+    "scored_frames": 39,
+    "protocol": {
+      "artifact": "locked_protocol.json",
+      "sha256": "2d158ad1e90bef9afb9d6982071697683adb6ff09e6469e50008e4fac5b40083"
+    },
+    "reference_metrics": {
+      "artifact": "recall_metrics.json",
+      "sha256": "9db7276c638cafb04fc3ede2c1829111f8198449d4f61855a80afa2e97b3f8ee"
+    },
+    "photo_selection": {
+      "epoch": 1,
+      "point": {
+        "threshold": 0.2,
+        "small_swimmer_positives": 24,
+        "small_swimmer_hits": 20,
+        "small_swimmer_recall": 0.8333333333333334,
+        "person_recall": 0.7597402597402597,
+        "TP": 117,
+        "FP": 163,
+        "FN": 37,
+        "FP_per_image": 3.0185185185185186
+      },
+      "fp_budget": 4.0,
+      "match_iou": 0.3
+    },
+    "fixed_thresholds": {
+      "public": {
+        "pooled": {
+          "0.3": {
+            "images": 39,
+            "score_threshold": 0.15,
+            "iou": 0.3,
+            "person": {
+              "positives": 836,
+              "hits": 552,
+              "misses": 284,
+              "recall": 0.6602870813397129
+            },
+            "small_water_person": {
+              "positives": 277,
+              "hits": 188,
+              "misses": 89,
+              "recall": 0.6787003610108303
+            },
+            "wave_occluded_water_person": {
+              "positives": 30,
+              "hits": 27,
+              "misses": 3,
+              "recall": 0.9
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 2,
+                "hits": 0,
+                "misses": 2,
+                "recall": 0.0
+              },
+              "8<=s<12": {
+                "positives": 81,
+                "hits": 48,
+                "misses": 33,
+                "recall": 0.5925925925925926
+              },
+              "12<=s<20": {
+                "positives": 194,
+                "hits": 140,
+                "misses": 54,
+                "recall": 0.7216494845360825
+              },
+              "20<=s": {
+                "positives": 185,
+                "hits": 160,
+                "misses": 25,
+                "recall": 0.8648648648648649
+              }
+            },
+            "false_positives": 278,
+            "false_positives_per_image": 7.128205128205129,
+            "ignored_predictions": 64
+          },
+          "0.5": {
+            "images": 39,
+            "score_threshold": 0.15,
+            "iou": 0.5,
+            "person": {
+              "positives": 836,
+              "hits": 515,
+              "misses": 321,
+              "recall": 0.6160287081339713
+            },
+            "small_water_person": {
+              "positives": 277,
+              "hits": 178,
+              "misses": 99,
+              "recall": 0.6425992779783394
+            },
+            "wave_occluded_water_person": {
+              "positives": 30,
+              "hits": 27,
+              "misses": 3,
+              "recall": 0.9
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 2,
+                "hits": 0,
+                "misses": 2,
+                "recall": 0.0
+              },
+              "8<=s<12": {
+                "positives": 81,
+                "hits": 44,
+                "misses": 37,
+                "recall": 0.5432098765432098
+              },
+              "12<=s<20": {
+                "positives": 194,
+                "hits": 134,
+                "misses": 60,
+                "recall": 0.6907216494845361
+              },
+              "20<=s": {
+                "positives": 185,
+                "hits": 141,
+                "misses": 44,
+                "recall": 0.7621621621621621
+              }
+            },
+            "false_positives": 313,
+            "false_positives_per_image": 8.025641025641026,
+            "ignored_predictions": 66
+          }
+        },
+        "per_video_iou_030": {
+          "37293834": {
+            "images": 16,
+            "score_threshold": 0.15,
+            "iou": 0.3,
+            "person": {
+              "positives": 690,
+              "hits": 421,
+              "misses": 269,
+              "recall": 0.6101449275362318
+            },
+            "small_water_person": {
+              "positives": 196,
+              "hits": 119,
+              "misses": 77,
+              "recall": 0.6071428571428571
+            },
+            "wave_occluded_water_person": {
+              "positives": 0,
+              "hits": 0,
+              "misses": 0,
+              "recall": null
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 2,
+                "hits": 0,
+                "misses": 2,
+                "recall": 0.0
+              },
+              "8<=s<12": {
+                "positives": 53,
+                "hits": 25,
+                "misses": 28,
+                "recall": 0.4716981132075472
+              },
+              "12<=s<20": {
+                "positives": 141,
+                "hits": 94,
+                "misses": 47,
+                "recall": 0.6666666666666666
+              },
+              "20<=s": {
+                "positives": 120,
+                "hits": 98,
+                "misses": 22,
+                "recall": 0.8166666666666667
+              }
+            },
+            "false_positives": 181,
+            "false_positives_per_image": 11.3125,
+            "ignored_predictions": 64
+          },
+          "5012847": {
+            "images": 15,
+            "score_threshold": 0.15,
+            "iou": 0.3,
+            "person": {
+              "positives": 65,
+              "hits": 57,
+              "misses": 8,
+              "recall": 0.8769230769230769
+            },
+            "small_water_person": {
+              "positives": 44,
+              "hits": 38,
+              "misses": 6,
+              "recall": 0.8636363636363636
+            },
+            "wave_occluded_water_person": {
+              "positives": 18,
+              "hits": 16,
+              "misses": 2,
+              "recall": 0.8888888888888888
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 0,
+                "hits": 0,
+                "misses": 0,
+                "recall": null
+              },
+              "8<=s<12": {
+                "positives": 25,
+                "hits": 20,
+                "misses": 5,
+                "recall": 0.8
+              },
+              "12<=s<20": {
+                "positives": 19,
+                "hits": 18,
+                "misses": 1,
+                "recall": 0.9473684210526315
+              },
+              "20<=s": {
+                "positives": 21,
+                "hits": 19,
+                "misses": 2,
+                "recall": 0.9047619047619048
+              }
+            },
+            "false_positives": 33,
+            "false_positives_per_image": 2.2,
+            "ignored_predictions": 0
+          },
+          "9700143": {
+            "images": 8,
+            "score_threshold": 0.15,
+            "iou": 0.3,
+            "person": {
+              "positives": 81,
+              "hits": 74,
+              "misses": 7,
+              "recall": 0.9135802469135802
+            },
+            "small_water_person": {
+              "positives": 37,
+              "hits": 31,
+              "misses": 6,
+              "recall": 0.8378378378378378
+            },
+            "wave_occluded_water_person": {
+              "positives": 12,
+              "hits": 11,
+              "misses": 1,
+              "recall": 0.9166666666666666
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 0,
+                "hits": 0,
+                "misses": 0,
+                "recall": null
+              },
+              "8<=s<12": {
+                "positives": 3,
+                "hits": 3,
+                "misses": 0,
+                "recall": 1.0
+              },
+              "12<=s<20": {
+                "positives": 34,
+                "hits": 28,
+                "misses": 6,
+                "recall": 0.8235294117647058
+              },
+              "20<=s": {
+                "positives": 44,
+                "hits": 43,
+                "misses": 1,
+                "recall": 0.9772727272727273
+              }
+            },
+            "false_positives": 64,
+            "false_positives_per_image": 8.0,
+            "ignored_predictions": 0
+          }
+        }
+      },
+      "finetuned": {
+        "pooled": {
+          "0.3": {
+            "images": 39,
+            "score_threshold": 0.2,
+            "iou": 0.3,
+            "person": {
+              "positives": 836,
+              "hits": 578,
+              "misses": 258,
+              "recall": 0.6913875598086124
+            },
+            "small_water_person": {
+              "positives": 277,
+              "hits": 201,
+              "misses": 76,
+              "recall": 0.7256317689530686
+            },
+            "wave_occluded_water_person": {
+              "positives": 30,
+              "hits": 28,
+              "misses": 2,
+              "recall": 0.9333333333333333
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 2,
+                "hits": 0,
+                "misses": 2,
+                "recall": 0.0
+              },
+              "8<=s<12": {
+                "positives": 81,
+                "hits": 54,
+                "misses": 27,
+                "recall": 0.6666666666666666
+              },
+              "12<=s<20": {
+                "positives": 194,
+                "hits": 147,
+                "misses": 47,
+                "recall": 0.7577319587628866
+              },
+              "20<=s": {
+                "positives": 185,
+                "hits": 161,
+                "misses": 24,
+                "recall": 0.8702702702702703
+              }
+            },
+            "false_positives": 221,
+            "false_positives_per_image": 5.666666666666667,
+            "ignored_predictions": 46
+          },
+          "0.5": {
+            "images": 39,
+            "score_threshold": 0.2,
+            "iou": 0.5,
+            "person": {
+              "positives": 836,
+              "hits": 530,
+              "misses": 306,
+              "recall": 0.6339712918660287
+            },
+            "small_water_person": {
+              "positives": 277,
+              "hits": 185,
+              "misses": 92,
+              "recall": 0.6678700361010831
+            },
+            "wave_occluded_water_person": {
+              "positives": 30,
+              "hits": 28,
+              "misses": 2,
+              "recall": 0.9333333333333333
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 2,
+                "hits": 0,
+                "misses": 2,
+                "recall": 0.0
+              },
+              "8<=s<12": {
+                "positives": 81,
+                "hits": 46,
+                "misses": 35,
+                "recall": 0.5679012345679012
+              },
+              "12<=s<20": {
+                "positives": 194,
+                "hits": 139,
+                "misses": 55,
+                "recall": 0.7164948453608248
+              },
+              "20<=s": {
+                "positives": 185,
+                "hits": 140,
+                "misses": 45,
+                "recall": 0.7567567567567568
+              }
+            },
+            "false_positives": 267,
+            "false_positives_per_image": 6.846153846153846,
+            "ignored_predictions": 48
+          }
+        },
+        "per_video_iou_030": {
+          "37293834": {
+            "images": 16,
+            "score_threshold": 0.2,
+            "iou": 0.3,
+            "person": {
+              "positives": 690,
+              "hits": 443,
+              "misses": 247,
+              "recall": 0.6420289855072464
+            },
+            "small_water_person": {
+              "positives": 196,
+              "hits": 129,
+              "misses": 67,
+              "recall": 0.6581632653061225
+            },
+            "wave_occluded_water_person": {
+              "positives": 0,
+              "hits": 0,
+              "misses": 0,
+              "recall": null
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 2,
+                "hits": 0,
+                "misses": 2,
+                "recall": 0.0
+              },
+              "8<=s<12": {
+                "positives": 53,
+                "hits": 29,
+                "misses": 24,
+                "recall": 0.5471698113207547
+              },
+              "12<=s<20": {
+                "positives": 141,
+                "hits": 100,
+                "misses": 41,
+                "recall": 0.7092198581560284
+              },
+              "20<=s": {
+                "positives": 120,
+                "hits": 98,
+                "misses": 22,
+                "recall": 0.8166666666666667
+              }
+            },
+            "false_positives": 131,
+            "false_positives_per_image": 8.1875,
+            "ignored_predictions": 46
+          },
+          "5012847": {
+            "images": 15,
+            "score_threshold": 0.2,
+            "iou": 0.3,
+            "person": {
+              "positives": 65,
+              "hits": 61,
+              "misses": 4,
+              "recall": 0.9384615384615385
+            },
+            "small_water_person": {
+              "positives": 44,
+              "hits": 41,
+              "misses": 3,
+              "recall": 0.9318181818181818
+            },
+            "wave_occluded_water_person": {
+              "positives": 18,
+              "hits": 17,
+              "misses": 1,
+              "recall": 0.9444444444444444
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 0,
+                "hits": 0,
+                "misses": 0,
+                "recall": null
+              },
+              "8<=s<12": {
+                "positives": 25,
+                "hits": 22,
+                "misses": 3,
+                "recall": 0.88
+              },
+              "12<=s<20": {
+                "positives": 19,
+                "hits": 19,
+                "misses": 0,
+                "recall": 1.0
+              },
+              "20<=s": {
+                "positives": 21,
+                "hits": 20,
+                "misses": 1,
+                "recall": 0.9523809523809523
+              }
+            },
+            "false_positives": 39,
+            "false_positives_per_image": 2.6,
+            "ignored_predictions": 0
+          },
+          "9700143": {
+            "images": 8,
+            "score_threshold": 0.2,
+            "iou": 0.3,
+            "person": {
+              "positives": 81,
+              "hits": 74,
+              "misses": 7,
+              "recall": 0.9135802469135802
+            },
+            "small_water_person": {
+              "positives": 37,
+              "hits": 31,
+              "misses": 6,
+              "recall": 0.8378378378378378
+            },
+            "wave_occluded_water_person": {
+              "positives": 12,
+              "hits": 11,
+              "misses": 1,
+              "recall": 0.9166666666666666
+            },
+            "water_size_groups": {
+              "2<=s<8": {
+                "positives": 0,
+                "hits": 0,
+                "misses": 0,
+                "recall": null
+              },
+              "8<=s<12": {
+                "positives": 3,
+                "hits": 3,
+                "misses": 0,
+                "recall": 1.0
+              },
+              "12<=s<20": {
+                "positives": 34,
+                "hits": 28,
+                "misses": 6,
+                "recall": 0.8235294117647058
+              },
+              "20<=s": {
+                "positives": 44,
+                "hits": 43,
+                "misses": 1,
+                "recall": 0.9772727272727273
+              }
+            },
+            "false_positives": 51,
+            "false_positives_per_image": 6.375,
+            "ignored_predictions": 0
+          }
+        }
+      }
+    },
+    "common_thresholds_iou_030": {
+      "public": {
+        "0.15": {
+          "images": 39,
+          "score_threshold": 0.15,
+          "iou": 0.3,
+          "person": {
+            "positives": 836,
+            "hits": 552,
+            "misses": 284,
+            "recall": 0.6602870813397129
+          },
+          "small_water_person": {
+            "positives": 277,
+            "hits": 188,
+            "misses": 89,
+            "recall": 0.6787003610108303
+          },
+          "wave_occluded_water_person": {
+            "positives": 30,
+            "hits": 27,
+            "misses": 3,
+            "recall": 0.9
+          },
+          "water_size_groups": {
+            "2<=s<8": {
+              "positives": 2,
+              "hits": 0,
+              "misses": 2,
+              "recall": 0.0
+            },
+            "8<=s<12": {
+              "positives": 81,
+              "hits": 48,
+              "misses": 33,
+              "recall": 0.5925925925925926
+            },
+            "12<=s<20": {
+              "positives": 194,
+              "hits": 140,
+              "misses": 54,
+              "recall": 0.7216494845360825
+            },
+            "20<=s": {
+              "positives": 185,
+              "hits": 160,
+              "misses": 25,
+              "recall": 0.8648648648648649
+            }
+          },
+          "false_positives": 278,
+          "false_positives_per_image": 7.128205128205129,
+          "ignored_predictions": 64
+        },
+        "0.20": {
+          "images": 39,
+          "score_threshold": 0.2,
+          "iou": 0.3,
+          "person": {
+            "positives": 836,
+            "hits": 490,
+            "misses": 346,
+            "recall": 0.5861244019138756
+          },
+          "small_water_person": {
+            "positives": 277,
+            "hits": 172,
+            "misses": 105,
+            "recall": 0.6209386281588448
+          },
+          "wave_occluded_water_person": {
+            "positives": 30,
+            "hits": 27,
+            "misses": 3,
+            "recall": 0.9
+          },
+          "water_size_groups": {
+            "2<=s<8": {
+              "positives": 2,
+              "hits": 0,
+              "misses": 2,
+              "recall": 0.0
+            },
+            "8<=s<12": {
+              "positives": 81,
+              "hits": 42,
+              "misses": 39,
+              "recall": 0.5185185185185185
+            },
+            "12<=s<20": {
+              "positives": 194,
+              "hits": 130,
+              "misses": 64,
+              "recall": 0.6701030927835051
+            },
+            "20<=s": {
+              "positives": 185,
+              "hits": 155,
+              "misses": 30,
+              "recall": 0.8378378378378378
+            }
+          },
+          "false_positives": 146,
+          "false_positives_per_image": 3.7435897435897436,
+          "ignored_predictions": 25
+        },
+        "0.25": {
+          "images": 39,
+          "score_threshold": 0.25,
+          "iou": 0.3,
+          "person": {
+            "positives": 836,
+            "hits": 445,
+            "misses": 391,
+            "recall": 0.5322966507177034
+          },
+          "small_water_person": {
+            "positives": 277,
+            "hits": 161,
+            "misses": 116,
+            "recall": 0.5812274368231047
+          },
+          "wave_occluded_water_person": {
+            "positives": 30,
+            "hits": 27,
+            "misses": 3,
+            "recall": 0.9
+          },
+          "water_size_groups": {
+            "2<=s<8": {
+              "positives": 2,
+              "hits": 0,
+              "misses": 2,
+              "recall": 0.0
+            },
+            "8<=s<12": {
+              "positives": 81,
+              "hits": 35,
+              "misses": 46,
+              "recall": 0.43209876543209874
+            },
+            "12<=s<20": {
+              "positives": 194,
+              "hits": 126,
+              "misses": 68,
+              "recall": 0.6494845360824743
+            },
+            "20<=s": {
+              "positives": 185,
+              "hits": 151,
+              "misses": 34,
+              "recall": 0.8162162162162162
+            }
+          },
+          "false_positives": 67,
+          "false_positives_per_image": 1.7179487179487178,
+          "ignored_predictions": 8
+        }
+      },
+      "finetuned": {
+        "0.15": {
+          "images": 39,
+          "score_threshold": 0.15,
+          "iou": 0.3,
+          "person": {
+            "positives": 836,
+            "hits": 626,
+            "misses": 210,
+            "recall": 0.7488038277511961
+          },
+          "small_water_person": {
+            "positives": 277,
+            "hits": 212,
+            "misses": 65,
+            "recall": 0.7653429602888087
+          },
+          "wave_occluded_water_person": {
+            "positives": 30,
+            "hits": 28,
+            "misses": 2,
+            "recall": 0.9333333333333333
+          },
+          "water_size_groups": {
+            "2<=s<8": {
+              "positives": 2,
+              "hits": 0,
+              "misses": 2,
+              "recall": 0.0
+            },
+            "8<=s<12": {
+              "positives": 81,
+              "hits": 58,
+              "misses": 23,
+              "recall": 0.7160493827160493
+            },
+            "12<=s<20": {
+              "positives": 194,
+              "hits": 154,
+              "misses": 40,
+              "recall": 0.7938144329896907
+            },
+            "20<=s": {
+              "positives": 185,
+              "hits": 165,
+              "misses": 20,
+              "recall": 0.8918918918918919
+            }
+          },
+          "false_positives": 378,
+          "false_positives_per_image": 9.692307692307692,
+          "ignored_predictions": 91
+        },
+        "0.20": {
+          "images": 39,
+          "score_threshold": 0.2,
+          "iou": 0.3,
+          "person": {
+            "positives": 836,
+            "hits": 578,
+            "misses": 258,
+            "recall": 0.6913875598086124
+          },
+          "small_water_person": {
+            "positives": 277,
+            "hits": 201,
+            "misses": 76,
+            "recall": 0.7256317689530686
+          },
+          "wave_occluded_water_person": {
+            "positives": 30,
+            "hits": 28,
+            "misses": 2,
+            "recall": 0.9333333333333333
+          },
+          "water_size_groups": {
+            "2<=s<8": {
+              "positives": 2,
+              "hits": 0,
+              "misses": 2,
+              "recall": 0.0
+            },
+            "8<=s<12": {
+              "positives": 81,
+              "hits": 54,
+              "misses": 27,
+              "recall": 0.6666666666666666
+            },
+            "12<=s<20": {
+              "positives": 194,
+              "hits": 147,
+              "misses": 47,
+              "recall": 0.7577319587628866
+            },
+            "20<=s": {
+              "positives": 185,
+              "hits": 161,
+              "misses": 24,
+              "recall": 0.8702702702702703
+            }
+          },
+          "false_positives": 221,
+          "false_positives_per_image": 5.666666666666667,
+          "ignored_predictions": 46
+        },
+        "0.25": {
+          "images": 39,
+          "score_threshold": 0.25,
+          "iou": 0.3,
+          "person": {
+            "positives": 836,
+            "hits": 530,
+            "misses": 306,
+            "recall": 0.6339712918660287
+          },
+          "small_water_person": {
+            "positives": 277,
+            "hits": 194,
+            "misses": 83,
+            "recall": 0.7003610108303249
+          },
+          "wave_occluded_water_person": {
+            "positives": 30,
+            "hits": 28,
+            "misses": 2,
+            "recall": 0.9333333333333333
+          },
+          "water_size_groups": {
+            "2<=s<8": {
+              "positives": 2,
+              "hits": 0,
+              "misses": 2,
+              "recall": 0.0
+            },
+            "8<=s<12": {
+              "positives": 81,
+              "hits": 53,
+              "misses": 28,
+              "recall": 0.654320987654321
+            },
+            "12<=s<20": {
+              "positives": 194,
+              "hits": 141,
+              "misses": 53,
+              "recall": 0.7268041237113402
+            },
+            "20<=s": {
+              "positives": 185,
+              "hits": 157,
+              "misses": 28,
+              "recall": 0.8486486486486486
+            }
+          },
+          "false_positives": 126,
+          "false_positives_per_image": 3.230769230769231,
+          "ignored_predictions": 24
+        }
+      }
+    },
+    "comparison_media": [
+      {
+        "file": "../assets/recall-v2-37293834.mp4",
+        "pexels_id": "37293834",
+        "frames": 904,
+        "size_bytes": 17404319,
+        "sha256": "fa68eb1ef35f6b785577e24fcebaccb07134cd3677d6cbb1867ffb20b04b7dc6"
+      },
+      {
+        "file": "../assets/recall-v2-5012847.mp4",
+        "pexels_id": "5012847",
+        "frames": 704,
+        "size_bytes": 16252510,
+        "sha256": "33a26493c9de7af8af34b8fe61aab8bd1ef5861ce0582c6e654e3683f3feaf43"
+      },
+      {
+        "file": "../assets/recall-v2-9700143.mp4",
+        "pexels_id": "9700143",
+        "frames": 368,
+        "size_bytes": 8709229,
+        "sha256": "f77771507bb96b27dbe553c661fdc7851288be0330b07d162af129600ea7d611"
+      }
+    ]
+  },
+  "drowning_detection": {
+    "holdout_videos": 1,
+    "drowning_events": 1,
+    "sampled_frames": 150,
+    "sample_hz": 5,
+    "holdout_thresholds": [
+      {
+        "threshold": 0.2,
+        "drowning_targets": 62,
+        "drowning_hits": 27,
+        "detection_misses": 35,
+        "state_misses": 0,
+        "normal_targets": 5869,
+        "normal_false_alarms": 5005,
+        "unmatched_alerts": 17666
+      },
+      {
+        "threshold": 0.3,
+        "drowning_targets": 62,
+        "drowning_hits": 27,
+        "detection_misses": 35,
+        "state_misses": 0,
+        "normal_targets": 5869,
+        "normal_false_alarms": 5005,
+        "unmatched_alerts": 17666
+      },
+      {
+        "threshold": 0.4,
+        "drowning_targets": 62,
+        "drowning_hits": 27,
+        "detection_misses": 35,
+        "state_misses": 0,
+        "normal_targets": 5869,
+        "normal_false_alarms": 4049,
+        "unmatched_alerts": 15247
+      },
+      {
+        "threshold": 0.5,
+        "drowning_targets": 62,
+        "drowning_hits": 21,
+        "detection_misses": 35,
+        "state_misses": 6,
+        "normal_targets": 5869,
+        "normal_false_alarms": 2188,
+        "unmatched_alerts": 10062
+      }
+    ],
+    "holdout_source": {
+      "artifact": "holdout_thresholds.csv",
+      "sha256": "a16194a03b7e7b8c96c9c74da1b611d9ab74cc81fa27a9a36763c4a65dff9ff1"
+    },
+    "visible_detection_matches": {
+      "visible_annotations": 48,
+      "score_025_matches": 27,
+      "score_005_matches": 32,
+      "source": {
+        "artifact": "summary.json",
+        "sha256": "4cb28a034e8496081d456d66126416af9244e5a1078062cafaeb252f9cbc6cc5"
+      }
+    },
+    "paired_ground_truth_history_threshold_050": [
+      {
+        "history": "0s",
+        "positive": 19,
+        "normal": 3037,
+        "tp": 19,
+        "fp": 1461,
+        "positive_events": 1
+      },
+      {
+        "history": "1s",
+        "positive": 19,
+        "normal": 3037,
+        "tp": 19,
+        "fp": 1198,
+        "positive_events": 1
+      }
+    ],
+    "history_source": {
+      "artifact": "size_duration_visible_metrics.csv",
+      "sha256": "ae8c495f1d44587debb8b0ceea78330710319e3cec7f2965b66694e4f935c9e0"
+    },
+    "same_video_followup": {
+      "drowning_hits": 15,
+      "normal_false_alarms": 332,
+      "unmatched_alerts": 2615,
+      "training_included_excerpt": true,
+      "source": {
+        "artifact": "comparison.json",
+        "sha256": "a83900428120e74ac87ebd9e932e3079ad2766880b871fcfd8c52c7fef2885b5"
+      }
+    }
+  },
+  "buoy_boundary_alerts": {
+    "sample_hz": 5,
+    "source_time": [
+      34.48445,
+      59.893166666666666
+    ],
+    "observed_frames": 128,
+    "rule": {
+      "max_missing_samples": 2,
+      "near_distance_px": 120,
+      "min_approach_px_per_s": 20,
+      "outside_distance_px": 0,
+      "outside_samples": 1
+    },
+    "visually_verified_crossing_interval_s": [
+      45.7124,
+      46.2129
+    ],
+    "alarm_offset_from_crossing_s": [
+      -0.31705000000000183,
+      0.18344999999999345
+    ],
+    "alarm_seconds_in_crossing_window": 45.895849999999996,
+    "cautions_before_verified_crossing": 0,
+    "caution_episodes": 3,
+    "alarm_episodes": 11,
+    "manually_excluded_buoy_detections": 9,
+    "parallel_swimming": {
+      "sample_seconds": [
+        8.6,
+        8.8,
+        9.0
+      ],
+      "distance_only_cautions": 3,
+      "direction_cautions": 0
+    },
+    "source": {
+      "artifact": "boundary_crossing_sspnet_final_events.json",
+      "sha256": "6603b3cd99c04f27b76fd6da26c9011aee3e9c9dfbe3e5b11e6dfc2c2637743e"
+    }
+  }
+}
