@@ -6,14 +6,13 @@
 
 전체 1,547장, swimmer 정답 6,206개, 매칭 IoU 0.3, 전체 이미지 추론이다.
 
-| 파일 | 모델·설정 |
+| 모델 | 검출 기준별 JSON |
 |---|---|
-| [sea-public-025.json](sea-public-025.json) | 공개 SSPNet, 신뢰도 0.25 |
-| [sea-public-005.json](sea-public-005.json) | 공개 SSPNet, 신뢰도 0.05 |
-| [sea-finetuned-025.json](sea-finetuned-025.json) | 5 epoch 추가 학습 SSPNet, 신뢰도 0.25 |
-| [sea-yolo26m-025.json](sea-yolo26m-025.json) | 공개 YOLO26m, 신뢰도 0.25 |
-| [sea-yolo26m-005.json](sea-yolo26m-005.json) | 공개 YOLO26m, 신뢰도 0.05 |
-| [sspnet-thresholds.json](sspnet-thresholds.json) | 저장된 공개 SSPNet 예측을 0.25·0.20·0.15·0.10·0.05로 재채점한 집계 |
+| 공개 SSPNet | [0.25](sea-public-025.json) · [0.05](sea-public-005.json) |
+| 5에포크 추가 학습 SSPNet | [0.25](sea-finetuned-025.json) |
+| 공개 YOLO26m | [0.25](sea-yolo26m-025.json) · [0.05](sea-yolo26m-005.json) |
+
+[공개 SSPNet 검출 기준별 재채점](sspnet-thresholds.json)은 저장한 예측에 0.25·0.20·0.15·0.10·0.05를 각각 적용한 집계다.
 
 `geometric_2to20`은 원본 배포 이미지에서 `2 ≤ √(박스 가로×세로) < 20`픽셀인 정답 339개의 결과다. `tiny_le20` 등 다른 크기 정의와 혼합하지 않는다. `AP50_saved_predictions_101point`는 이 평가에서 사용하지 않으므로 README를 mAP 결과로 해석하지 않는다.
 
